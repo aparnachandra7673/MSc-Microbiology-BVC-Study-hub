@@ -1,0 +1,122 @@
+[
+  {
+    "id": "v1n1",
+    "semester": "Semester I",
+    "subject": "Virology",
+    "type": "Notes",
+    "title": "General properties and classification of viruses",
+    "description": "Unit-wise lecture notes — replace with the approved class PDF.",
+    "url": "",
+    "tags": "virus classification morphology"
+  },
+  {
+    "id": "v1p1",
+    "semester": "Semester I",
+    "subject": "Virology",
+    "type": "PPT",
+    "title": "Morphology and structure of viruses",
+    "description": "Lecture presentation with diagrams.",
+    "url": "",
+    "tags": "capsid symmetry envelope"
+  },
+  {
+    "id": "i1n1",
+    "semester": "Semester I",
+    "subject": "Immunology",
+    "type": "Notes",
+    "title": "Innate and adaptive immunity",
+    "description": "Core concepts and comparison tables.",
+    "url": "",
+    "tags": "immunity innate adaptive"
+  },
+  {
+    "id": "m1p1",
+    "semester": "Semester I",
+    "subject": "General Microbiology",
+    "type": "PPT",
+    "title": "Microbial diversity and physiology",
+    "description": "Introductory lecture presentation.",
+    "url": "",
+    "tags": "microbial physiology diversity"
+  },
+  {
+    "id": "mb2n1",
+    "semester": "Semester II",
+    "subject": "Molecular Biology",
+    "type": "Notes",
+    "title": "DNA replication, transcription and translation",
+    "description": "Central dogma and molecular mechanisms.",
+    "url": "",
+    "tags": "DNA RNA protein"
+  },
+  {
+    "id": "im2q1",
+    "semester": "Semester II",
+    "subject": "Immunology",
+    "type": "Question Bank",
+    "title": "Immunology unit-wise revision questions",
+    "description": "Add university-style short and essay questions.",
+    "url": "",
+    "tags": "MCQ revision"
+  },
+  {
+    "id": "mb3n1",
+    "semester": "Semester III",
+    "subject": "Molecular Biotechnology",
+    "type": "Notes",
+    "title": "Molecular markers: RAPD, RFLP, AFLP and SSR",
+    "description": "Principles, workflow and applications.",
+    "url": "",
+    "tags": "markers RAPD RFLP AFLP SSR"
+  },
+  {
+    "id": "ai3p1",
+    "semester": "Semester III",
+    "subject": "AI in Biology",
+    "type": "PPT",
+    "title": "Applications of AI in bioinformatics",
+    "description": "Machine learning applications in biological research.",
+    "url": "",
+    "tags": "AI machine learning bioinformatics"
+  },
+  {
+    "id": "v3p1",
+    "semester": "Semester III",
+    "subject": "Virology",
+    "type": "PPT",
+    "title": "Cultivation of plant viruses and bacteriophages",
+    "description": "Methods, systems and applications.",
+    "url": "",
+    "tags": "plant viruses bacteriophage"
+  },
+  {
+    "id": "pr3m1",
+    "semester": "Semester III",
+    "subject": "Practical Resources",
+    "type": "Practical Manual",
+    "title": "Molecular biotechnology practical manual",
+    "description": "Add validated protocols and safety guidance.",
+    "url": "",
+    "tags": "PCR electrophoresis practical"
+  },
+  {
+    "id": "r4n1",
+    "semester": "Semester IV",
+    "subject": "Research Methods",
+    "type": "Notes",
+    "title": "Research design, literature review and scientific writing",
+    "description": "Guidance for dissertation planning and reporting.",
+    "url": "",
+    "tags": "research dissertation"
+  },
+  {
+    "id": "p4q1",
+    "semester": "Semester IV",
+    "subject": "Project & Dissertation",
+    "type": "Question Bank",
+    "title": "Viva voce preparation and research questions",
+    "description": "Questions for project review and viva practice.",
+    "url": "",
+    "tags": "dissertation viva"
+  }
+]

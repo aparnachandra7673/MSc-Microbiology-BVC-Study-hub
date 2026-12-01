@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Open-access MSc Microbiology learning portal: semester-wise notes, presentations, practical resources, quizzes and downloads.">
+<title>MSc Microbiology Study Hub</title>
+<style>
+:root{--navy:#143b50;--teal:#138575;--mint:#e7f4f1;--ink:#20313a;--muted:#657780;--bg:#f4f7f8;--line:#dfe8eb;--white:#fff;--gold:#e5b85c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:linear-gradient(120deg,#102f43,#146e70);color:white;padding:26px 18px 42px}.wrap{max-width:1120px;margin:auto}
+.brand{display:flex;align-items:center;gap:12px}.logo{font-size:34px}.eyebrow{font-size:11px;letter-spacing:2px;color:#bce5dd;font-weight:800}.brand strong{font-size:18px;letter-spacing:.4px}
+.hero h1{font-size:clamp(29px,5vw,44px);line-height:1.1;margin:30px 0 9px}.hero p{max-width:700px;color:#d5e9e8;margin:0}
+main{max-width:1120px;margin:-22px auto 40px;padding:0 18px}.toolbar{display:flex;gap:10px;background:white;padding:12px;border-radius:14px;box-shadow:0 7px 25px #123b5014}
+input,select,textarea{font:inherit;border:1px solid var(--line);border-radius:9px;padding:11px;background:white;color:var(--ink);width:100%;min-width:0}
+.toolbar input{flex:1}button{border:0;border-radius:9px;padding:10px 14px;background:var(--teal);color:white;font-weight:700;cursor:pointer}button:hover{filter:brightness(.94)}button.secondary{background:#e7eff1;color:#214a56}button.dark{background:var(--navy)}button.danger{background:#a84444}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.tab{background:#e4eeee;color:#31535b}.tab.active{background:var(--navy);color:white}
+h2{font-size:22px;margin:0}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:25px 0 13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}.card,.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:17px;box-shadow:0 2px 8px #183a4608}
+.semcard{cursor:pointer;transition:.15s}.semcard:hover{transform:translateY(-2px);border-color:#8dbdb5}.semicon{font-size:26px}.semcard h3{margin:6px 0}.semcard p{margin:0;color:var(--muted);font-size:13px}
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.pill{font-size:11px;background:var(--mint);color:#17665b;border-radius:30px;padding:4px 9px;font-weight:700}
+.listitem{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 0;border-bottom:1px solid var(--line)}.listitem:last-child{border:0}.listitem strong{display:block}.listitem .meta{font-size:12px;color:var(--muted)}.listitem a{color:#087c70;font-weight:750;text-decoration:none;white-space:nowrap}.listitem a:hover{text-decoration:underline}
+.notice{padding:12px 14px;background:#eff7f5;border-left:4px solid var(--teal);border-radius:8px;font-size:13px;color:#31534f;margin:12px 0}
+.empty{text-align:center;color:var(--muted);padding:25px}
+.panel{margin-top:18px}.hidden{display:none!important}
+.quizq{padding:15px 0;border-bottom:1px solid var(--line)}.quizq:last-child{border:0}.quizq h3{font-size:16px;margin:0 0 10px}.choice{display:block;padding:8px 10px;margin:6px 0;border:1px solid var(--line);border-radius:8px;cursor:pointer}.choice input{width:auto;margin-right:8px}.feedback{font-size:13px;margin-top:7px;font-weight:650}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.formgrid .full{grid-column:1/-1}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}
+@media(max-width:600px){.toolbar{flex-direction:column}.formgrid{grid-template-columns:1fr}.formgrid .full{grid-column:auto}.listitem{align-items:flex-start}.listitem a{white-space:normal}}
+</style>
+</head>
+<body>
+<header><div class="wrap hero">
+ <div class="brand"><div class="logo">🔬</div><div><div class="eyebrow">OPEN ACCESS LEARNING PORTAL</div><strong>MSc MICROBIOLOGY STUDY HUB</strong></div></div>
+ <h1>Learn. Explore. Discover.</h1><p>Semester-wise study materials, practical resources and self-assessment for postgraduate Microbiology learners. Open to everyone — no student login required.</p>
+</div></header>
+<main>
+ <div class="toolbar"><input id="search" type="search" placeholder="Search notes, subjects, units or topics…" aria-label="Search resources"><button class="secondary" id="reset">Reset</button></div>
+ <nav id="mainTabs"><button class="tab active" data-view="home">Home</button><button class="tab" data-view="resources">Study materials</button><button class="tab" data-view="quiz">Quiz centre</button><button class="tab" data-view="faculty">Faculty desk</button></nav>
+ <section id="homeView">
+  <div class="sectionhead"><h2>Browse by semester</h2><span class="small">Choose a semester to filter resources</span></div>
+  <div class="grid">
+   <article class="card semcard" data-sem="Semester I"><div class="semicon">🧫</div><h3>Semester I</h3><p>Foundations of Microbiology, Virology, Immunology and core concepts.</p><div class="pills"><span class="pill">Notes</span><span class="pill">PPTs</span></div></article>
+   <article class="card semcard" data-sem="Semester II"><div class="semicon">🧬</div><h3>Semester II</h3><p>Molecular Biology, advanced concepts and subject revision.</p><div class="pills"><span class="pill">Notes</span><span class="pill">Question banks</span></div></article>
+   <article class="card semcard" data-sem="Semester III"><div class="semicon">💻</div><h3>Semester III</h3><p>Molecular Biotechnology, Virology, Bioinformatics and AI in Biology.</p><div class="pills"><span class="pill">PPTs</span><span class="pill">Practicals</span></div></article>
+   <article class="card semcard" data-sem="Semester IV"><div class="semicon">🔍</div><h3>Semester IV</h3><p>Research methods, dissertation planning and viva preparation.</p><div class="pills"><span class="pill">Research</span><span class="pill">Viva</span></div></article>
+  </div>
+  <div class="sectionhead"><h2>Quick access</h2></div>
+  <div class="grid">
+   <article class="card semcard" data-viewgo="resources"><div class="semicon">📚</div><h3>Lecture notes</h3><p>Find topic-wise study material.</p></article>
+   <article class="card semcard" data-viewgo="resources" data-kind="PPT"><div class="semicon">📊</div><h3>Presentations</h3><p>Open lecture slides and diagrams.</p></article>
+   <article class="card semcard" data-viewgo="resources" data-kind="Practical Manual"><div class="semicon">🧪</div><h3>Practical manuals</h3><p>Protocols and laboratory resources.</p></article>
+   <article class="card semcard" data-viewgo="quiz"><div class="semicon">✍️</div><h3>Test your knowledge</h3><p>Attempt MCQs and check explanations.</p></article>
+  </div>
+ </section>
+ <section id="resourcesView" class="hidden">
+  <div class="sectionhead"><h2>Study materials</h2><span id="resourceCount" class="small"></span></div>
+  <div class="pills" id="filters">
+   <button class="tab active" data-kind="All">All</button><button class="tab" data-kind="Notes">Notes</button><button class="tab" data-kind="PPT">PPTs</button><button class="tab" data-kind="Practical Manual">Practicals</button><button class="tab" data-kind="Question Bank">Question banks</button><button class="tab" data-kind="PDF">PDFs</button>
+  </div>
+  <div class="formgrid" style="margin:10px 0"><select id="semFilter"><option value="All">All semesters</option><option>Semester I</option><option>Semester II</option><option>Semester III</option><option>Semester IV</option></select><select id="subjectFilter"><option value="All">All subjects</option></select></div>
+  <div class="panel" id="resourceList"></div>
+ </section>
+ <section id="quizView" class="hidden">
+  <div class="sectionhead"><h2>Quiz centre</h2><span class="small">Sample practice MCQs</span></div>
+  <div class="notice">Select one answer for each question, then submit to see your score and explanations. Faculty can extend the question bank in the quiz data section of the HTML file.</div>
+  <div class="panel"><div id="quizArea"></div><div class="actions"><button id="submitQuiz">Submit answers</button><button class="secondary" id="retryQuiz">Try again</button></div><div id="quizResult" aria-live="polite"></div></div>
+ </section>
+ <section id="facultyView" class="hidden">
+  <div class="sectionhead"><h2>Faculty content desk</h2><span class="small">Prepare the public resource catalogue</span></div>
+  <div class="notice"><strong>Publishing model:</strong> This is a static website, so this editor does not directly change the live website or provide secure multi-user authentication. Add/edit entries here, export <code>resources.json</code>, then upload the exported file to your GitHub repository to publish the update. Do not enter confidential student data.</div>
+  <div class="panel">
+   <h3 id="formTitle" style="margin-top:0">Add a study resource</h3>
+   <form id="resourceForm"><input type="hidden" id="editId">
+    <div class="formgrid">
+     <label>Semester<select id="fSemester" required><option>Semester I</option><option>Semester II</option><option>Semester III</option><option>Semester IV</option></select></label>
+     <label>Subject<input id="fSubject" required placeholder="e.g. Virology"></label>
+     <label>Resource type<select id="fType"><option>Notes</option><option>PPT</option><option>PDF</option><option>Practical Manual</option><option>Question Bank</option><option>Video</option><option>External Link</option></select></label>
+     <label>Title<input id="fTitle" required placeholder="Resource title"></label>
+     <label class="full">Description<input id="fDescription" placeholder="Unit, topic or short description"></label>
+     <label class="full">Public file URL<input id="fUrl" type="url" placeholder="https://… (Google Drive / OneDrive / PDF link)"></label>
+     <label class="full">Search tags<input id="fTags" placeholder="e.g. virus, replication, unit 1"></label>
+    </div><div class="actions"><button type="submit">Save resource</button><button type="button" class="secondary" id="cancelEdit">Clear form</button></div>
+   </form>
+  </div>
+  <div class="panel"><div class="sectionhead"><h3 style="margin:0">Manage catalogue</h3><span id="adminCount" class="small"></span></div><div id="adminList"></div>
+   <div class="actions"><button id="exportJson">Export resources.json</button><label class="secondary" style="padding:10px 14px;border-radius:9px;cursor:pointer;font-weight:700">Import JSON<input type="file" id="importJson" accept=".json,application/json" style="display:none"></label><button class="secondary" id="restoreDefaults">Restore starter catalogue</button></div>
+   <p class="small">The export is the file to upload to GitHub. Keep a backup copy before replacing the live catalogue.</p>
+  </div>
+ </section>
+</main>
+<footer>MSc Microbiology Study Hub · Open learning for all · Share knowledge responsibly</footer>
+<script>
+const starter = [
+{id:"v1n1",semester:"Semester I",subject:"Virology",type:"Notes",title:"General properties and classification of viruses",description:"Unit-wise lecture notes — replace with the approved class PDF.",url:"",tags:"virus classification morphology"},
+{id:"v1p1",semester:"Semester I",subject:"Virology",type:"PPT",title:"Morphology and structure of viruses",description:"Lecture presentation with diagrams.",url:"",tags:"capsid symmetry envelope"},
+{id:"i1n1",semester:"Semester I",subject:"Immunology",type:"Notes",title:"Innate and adaptive immunity",description:"Core concepts and comparison tables.",url:"",tags:"immunity innate adaptive"},
+{id:"m1p1",semester:"Semester I",subject:"General Microbiology",type:"PPT",title:"Microbial diversity and physiology",description:"Introductory lecture presentation.",url:"",tags:"microbial physiology diversity"},
+{id:"mb2n1",semester:"Semester II",subject:"Molecular Biology",type:"Notes",title:"DNA replication, transcription and translation",description:"Central dogma and molecular mechanisms.",url:"",tags:"DNA RNA protein"},
+{id:"im2q1",semester:"Semester II",subject:"Immunology",type:"Question Bank",title:"Immunology unit-wise revision questions",description:"Add university-style short and essay questions.",url:"",tags:"MCQ revision"},
+{id:"mb3n1",semester:"Semester III",subject:"Molecular Biotechnology",type:"Notes",title:"Molecular markers: RAPD, RFLP, AFLP and SSR",description:"Principles, workflow and applications.",url:"",tags:"markers RAPD RFLP AFLP SSR"},
+{id:"ai3p1",semester:"Semester III",subject:"AI in Biology",type:"PPT",title:"Applications of AI in bioinformatics",description:"Machine learning applications in biological research.",url:"",tags:"AI machine learning bioinformatics"},
+{id:"v3p1",semester:"Semester III",subject:"Virology",type:"PPT",title:"Cultivation of plant viruses and bacteriophages",description:"Methods, systems and applications.",url:"",tags:"plant viruses bacteriophage"},
+{id:"pr3m1",semester:"Semester III",subject:"Practical Resources",type:"Practical Manual",title:"Molecular biotechnology practical manual",description:"Add validated protocols and safety guidance.",url:"",tags:"PCR electrophoresis practical"},
+{id:"r4n1",semester:"Semester IV",subject:"Research Methods",type:"Notes",title:"Research design, literature review and scientific writing",description:"Guidance for dissertation planning and reporting.",url:"",tags:"research dissertation"},
+{id:"p4q1",semester:"Semester IV",subject:"Project & Dissertation",type:"Question Bank",title:"Viva voce preparation and research questions",description:"Questions for project review and viva practice.",url:"",tags:"dissertation viva"}
+];
+let resources=starter.map(x=>({...x})), kind="All", currentView="home";
+const quizzes=[
+{q:"Which component forms the protein shell of a virus?",o:["Capsid","Ribosome","Cell wall","Mitochondrion"],a:0,e:"The capsid is the protein coat surrounding the viral genome."},
+{q:"Which cells are primarily responsible for antibody production?",o:["Neutrophils","Plasma cells","Erythrocytes","Platelets"],a:1,e:"Plasma cells are differentiated B lymphocytes that secrete antibodies."},
+{q:"Which technique is commonly used to amplify a specific DNA segment?",o:["ELISA","PCR","Gram staining","Western blot"],a:1,e:"Polymerase chain reaction amplifies a selected DNA region."},
+{q:"RAPD is based on amplification using:",o:["Random short primers","Only fluorescent antibodies","Restriction enzymes alone","Ribosomal proteins"],a:0,e:"RAPD uses short arbitrary primers in PCR to generate DNA fingerprints."},
+{q:"Which database is a major repository of nucleotide sequences?",o:["GenBank","PubMed only","PDB only","UniProt only"],a:0,e:"GenBank is a public nucleotide sequence database maintained by NCBI."}
+];
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function switchView(v){currentView=v;["home","resources","quiz","faculty"].forEach(x=>$(x+"View").classList.toggle("hidden",x!==v));document.querySelectorAll("#mainTabs .tab").forEach(b=>b.classList.toggle("active",b.dataset.view===v));if(v==="resources")renderResources();if(v==="faculty")renderAdmin();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll("#mainTabs [data-view]").forEach(b=>b.onclick=()=>switchView(b.dataset.view));
+document.querySelectorAll("[data-sem]").forEach(c=>c.onclick=()=>{switchView("resources");$("semFilter").value=c.dataset.sem;renderResources()});
+document.querySelectorAll("[data-viewgo]").forEach(c=>c.onclick=()=>{switchView(c.dataset.viewgo);if(c.dataset.kind){kind=c.dataset.kind;document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("active",b.dataset.kind===kind));renderResources()}});
+function populateSubjects(){let old=$("subjectFilter").value;let vals=[...new Set(resources.map(r=>r.subject))].sort();$("subjectFilter").innerHTML='<option value="All">All subjects</option>'+vals.map(s=>`<option>${esc(s)}</option>`).join("");$("subjectFilter").value=vals.includes(old)?old:"All"}
+function renderResources(){populateSubjects();let q=$("search").value.toLowerCase(),sem=$("semFilter").value,sub=$("subjectFilter").value;let rows=resources.filter(r=>(kind==="All"||r.type===kind)&&(sem==="All"||r.semester===sem)&&(sub==="All"||r.subject===sub)&&(!q||[r.title,r.subject,r.semester,r.description,r.tags,r.type].join(" ").toLowerCase().includes(q)));$("resourceCount").textContent=rows.length+" resource(s)";$("resourceList").innerHTML=rows.length?rows.map(r=>`<div class="listitem"><div><strong>${esc(r.title)}</strong><div class="meta">${esc(r.semester)} · ${esc(r.subject)} · ${esc(r.type)}</div><div class="small">${esc(r.description)}</div></div>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">Open / download ↗</a>`:'<span class="small">Resource link to be added</span>'}</div>`).join(""):'<div class="empty">No resources match your search. Try another filter.</div>'}
+document.querySelectorAll("#filters button").forEach(b=>b.onclick=()=>{kind=b.dataset.kind;document.querySelectorAll("#filters button").forEach(x=>x.classList.toggle("active",x===b));renderResources()});
+$("search").addEventListener("input",()=>{if(currentView==="resources")renderResources()});
+$("semFilter").onchange=renderResources;$("subjectFilter").onchange=renderResources;
+$("reset").onclick=()=>{$("search").value="";$("semFilter").value="All";$("subjectFilter").value="All";kind="All";document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("active",b.dataset.kind==="All"));renderResources()};
+function renderQuiz(){ $("quizArea").innerHTML=quizzes.map((q,i)=>`<div class="quizq"><h3>${i+1}. ${esc(q.q)}</h3>${q.o.map((o,j)=>`<label class="choice"><input type="radio" name="q${i}" value="${j}">${esc(o)}</label>`).join("")}<div class="feedback" id="fb${i}"></div></div>`).join("");$("quizResult").innerHTML=""}
+$("submitQuiz").onclick=()=>{let score=0;quizzes.forEach((q,i)=>{let chosen=document.querySelector(`input[name="q${i}"]:checked`),ok=chosen&&Number(chosen.value)===q.a;if(ok)score++;$("fb"+i).textContent=(ok?"Correct. ":"Not quite. ")+q.e;$("fb"+i).style.color=ok?"#13765e":"#a34a35"});$("quizResult").innerHTML=`<div class="notice"><strong>Your score: ${score} / ${quizzes.length}</strong> — ${Math.round(score/quizzes.length*100)}%</div>`};
+$("retryQuiz").onclick=renderQuiz;renderQuiz();
+function saveForm(e){e.preventDefault();let id=$("editId").value||"res-"+Date.now();let item={id,semester:$("fSemester").value,subject:$("fSubject").value.trim(),type:$("fType").value,title:$("fTitle").value.trim(),description:$("fDescription").value.trim(),url:$("fUrl").value.trim(),tags:$("fTags").value.trim()};let idx=resources.findIndex(r=>r.id===id);if(idx>=0)resources[idx]=item;else resources.push(item);clearForm();renderAdmin();renderResources()}
+$("resourceForm").onsubmit=saveForm;
+function clearForm(){$("resourceForm").reset();$("editId").value="";$("formTitle").textContent="Add a study resource"}
+$("cancelEdit").onclick=clearForm;
+function renderAdmin(){$("adminCount").textContent=resources.length+" entries";$("adminList").innerHTML=resources.map(r=>`<div class="listitem"><div><strong>${esc(r.title)}</strong><div class="meta">${esc(r.semester)} · ${esc(r.subject)} · ${esc(r.type)}</div></div><div class="actions" style="margin:0"><button class="secondary" data-edit="${esc(r.id)}">Edit</button><button class="danger" data-delete="${esc(r.id)}">Delete</button></div></div>`).join("");document.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>{let r=resources.find(x=>x.id===b.dataset.edit);$("editId").value=r.id;$("fSemester").value=r.semester;$("fSubject").value=r.subject;$("fType").value=r.type;$("fTitle").value=r.title;$("fDescription").value=r.description;$("fUrl").value=r.url;$("fTags").value=r.tags;$("formTitle").textContent="Edit resource";window.scrollTo({top:$("facultyView").offsetTop,behavior:"smooth"})});document.querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>{if(confirm("Delete this resource from the working catalogue?")){resources=resources.filter(x=>x.id!==b.dataset.delete);renderAdmin();renderResources()}})}
+$("exportJson").onclick=()=>{let blob=new Blob([JSON.stringify(resources,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="resources.json";a.click();URL.revokeObjectURL(a.href)};
+$("importJson").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let data=JSON.parse(await f.text());if(!Array.isArray(data)||!data.every(x=>x.title&&x.semester&&x.subject&&x.type))throw Error("Expected an array of resource entries with title, semester, subject and type.");resources=data;renderAdmin();renderResources();alert("Catalogue imported. Export resources.json after making changes.");}catch(err){alert("Could not import JSON: "+err.message)}e.target.value=""};
+$("restoreDefaults").onclick=()=>{if(confirm("Replace the current working catalogue with the starter resources?")){resources=starter.map(x=>({...x}));clearForm();renderAdmin();renderResources()}};
+renderResources();renderAdmin();
+// Hosted version loads the published catalogue. If fetch is unavailable (e.g. opening the file locally), starter data remains available.
+fetch("./resources.json").then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{if(Array.isArray(data)){resources=data;renderResources();renderAdmin()}}).catch(()=>{});
+</script>
+</body></html>
