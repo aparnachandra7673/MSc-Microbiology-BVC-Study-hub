@@ -1,122 +1,42 @@
 [
   {
-    "id": "v1n1",
-    "semester": "Semester I",
-    "subject": "Virology",
-    "type": "Notes",
-    "title": "General properties and classification of viruses",
-    "description": "Unit-wise lecture notes — replace with the approved class PDF.",
-    "url": "",
-    "tags": "virus classification morphology"
-  },
-  {
-    "id": "v1p1",
+    "id": "res-1796229976220",
     "semester": "Semester I",
     "subject": "Virology",
     "type": "PPT",
-    "title": "Morphology and structure of viruses",
-    "description": "Lecture presentation with diagrams.",
-    "url": "",
-    "tags": "capsid symmetry envelope"
+    "title": "History of virology (latest Scientific investigations)",
+    "description": "",
+    "url": "https://docs.google.com/presentation/d/1redOOyRirIzKtpAUb15nEQN0IDxUdlao/edit?usp=sharing&ouid=100030665004127246325&rtpof=true&sd=true",
+    "tags": "History of Virology (Latest scientific developments)"
   },
   {
-    "id": "i1n1",
+    "id": "res-1796230795603",
     "semester": "Semester I",
-    "subject": "Immunology",
-    "type": "Notes",
-    "title": "Innate and adaptive immunity",
-    "description": "Core concepts and comparison tables.",
-    "url": "",
-    "tags": "immunity innate adaptive"
-  },
-  {
-    "id": "m1p1",
-    "semester": "Semester I",
-    "subject": "General Microbiology",
-    "type": "PPT",
-    "title": "Microbial diversity and physiology",
-    "description": "Introductory lecture presentation.",
-    "url": "",
-    "tags": "microbial physiology diversity"
-  },
-  {
-    "id": "mb2n1",
-    "semester": "Semester II",
-    "subject": "Molecular Biology",
-    "type": "Notes",
-    "title": "DNA replication, transcription and translation",
-    "description": "Central dogma and molecular mechanisms.",
-    "url": "",
-    "tags": "DNA RNA protein"
-  },
-  {
-    "id": "im2q1",
-    "semester": "Semester II",
-    "subject": "Immunology",
-    "type": "Question Bank",
-    "title": "Immunology unit-wise revision questions",
-    "description": "Add university-style short and essay questions.",
-    "url": "",
-    "tags": "MCQ revision"
-  },
-  {
-    "id": "mb3n1",
-    "semester": "Semester III",
-    "subject": "Molecular Biotechnology",
-    "type": "Notes",
-    "title": "Molecular markers: RAPD, RFLP, AFLP and SSR",
-    "description": "Principles, workflow and applications.",
-    "url": "",
-    "tags": "markers RAPD RFLP AFLP SSR"
-  },
-  {
-    "id": "ai3p1",
-    "semester": "Semester III",
-    "subject": "AI in Biology",
-    "type": "PPT",
-    "title": "Applications of AI in bioinformatics",
-    "description": "Machine learning applications in biological research.",
-    "url": "",
-    "tags": "AI machine learning bioinformatics"
-  },
-  {
-    "id": "v3p1",
-    "semester": "Semester III",
     "subject": "Virology",
     "type": "PPT",
-    "title": "Cultivation of plant viruses and bacteriophages",
-    "description": "Methods, systems and applications.",
-    "url": "",
-    "tags": "plant viruses bacteriophage"
+    "title": "Baltimore Classification",
+    "description": "Unit 1, Topic 3",
+    "url": "https://docs.google.com/document/d/1CZcvvf-REw_RNk861xErzS9KEHI9EZWP/edit?usp=sharing&ouid=100030665004127246325&rtpof=true&sd=true",
+    "tags": "Baltimore classification"
   },
   {
-    "id": "pr3m1",
-    "semester": "Semester III",
-    "subject": "Practical Resources",
-    "type": "Practical Manual",
-    "title": "Molecular biotechnology practical manual",
-    "description": "Add validated protocols and safety guidance.",
-    "url": "",
-    "tags": "PCR electrophoresis practical"
-  },
-  {
-    "id": "r4n1",
-    "semester": "Semester IV",
-    "subject": "Research Methods",
+    "id": "res-1796231467988",
+    "semester": "Semester I",
+    "subject": "Virology",
     "type": "Notes",
-    "title": "Research design, literature review and scientific writing",
-    "description": "Guidance for dissertation planning and reporting.",
-    "url": "",
-    "tags": "research dissertation"
+    "title": "Viral Metagenomics and Metadata Resources",
+    "description": "Unit 1 Topic 4",
+    "url": "https://docs.google.com/document/d/1CZcvvf-REw_RNk861xErzS9KEHI9EZWP/edit?usp=sharing&ouid=100030665004127246325&rtpof=true&sd=true",
+    "tags": "Viral Metadata and Metagenomics"
   },
   {
-    "id": "p4q1",
-    "semester": "Semester IV",
-    "subject": "Project & Dissertation",
-    "type": "Question Bank",
-    "title": "Viva voce preparation and research questions",
-    "description": "Questions for project review and viva practice.",
-    "url": "",
-    "tags": "dissertation viva"
+    "id": "res-1796231935833",
+    "semester": "Semester I",
+    "subject": "Virology",
+    "type": "PDF",
+    "title": "ICTV Classification",
+    "description": "Unit 1 Topic 2",
+    "url": "https://drive.google.com/file/d/1ALViP3rfDr80yINdOVyshdcgfdaFqm9O/view?usp=sharing",
+    "tags": "ICTV"
   }
 ]
